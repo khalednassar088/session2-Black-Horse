@@ -1,0 +1,26 @@
+#hello{
+    color: black;
+    text-align: left;
+    text-transform: capitalize;
+    font-size: xx-large;
+}
+.Messi{
+    color: blue;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+.football{
+    color: aquamarine;
+    text-align: left;
+    font-size: larger;
+}
+#Lionel{
+    color: aqua;
+    text-align: left;
+    text-transform: none;
+    font-size: larger;
+}
+img{
+    width: 400px;
+}
